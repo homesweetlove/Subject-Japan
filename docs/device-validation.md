@@ -1,5 +1,9 @@
 # 네이티브 기기 검증
 
+## 2026-11-25 자동 검사와 현지 사용 기록
+
+11월 21~23일 개발자가 일본에서 앱을 사용했습니다. 기능별·기종별 결과표는 남아 있지 않아 아래 기기별 항목은 미검증 상태로 유지합니다. 11월 25일 커밋 `27e2ec8`의 [품질 검사](https://github.com/homesweetlove/Subject-Japan/actions/runs/45522816038), [네이티브 빌드](https://github.com/homesweetlove/Subject-Japan/actions/runs/45522816054), [테스트 APK 생성](https://github.com/homesweetlove/Subject-Japan/actions/runs/45522816079)이 성공했습니다. 설치 파일과 체크섬은 [릴리스 현황](release-status.md)에 있습니다.
+
 ## 2026-11-16 CI 업데이트 (실기기 검증과 구분)
 
 커밋 `457bf4cd4099dcb832ae51e55f27730f037d300c`에서 [Quality](https://github.com/homesweetlove/Subject-Japan/actions/runs/43784286549), [Native builds](https://github.com/homesweetlove/Subject-Japan/actions/runs/43784286531)(Android 및 iOS 시뮬레이터), [Android test APK](https://github.com/homesweetlove/Subject-Japan/actions/runs/43784286541) 워크플로가 모두 성공했습니다. ARM64 독립 실행 테스트 APK가 GitHub [프리릴리스](https://github.com/homesweetlove/Subject-Japan/releases/tag/android-test-43784286541)에 게시됐습니다.

@@ -2,9 +2,9 @@
 
 # SUBJECT:JAPAN
 
-[![Download Android test APK](https://img.shields.io/badge/Android-Download%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45324759232/Subject-Japan-android-test-arm64.apk) [![View releases](https://img.shields.io/badge/GitHub-All%20Releases-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases)
+[![Download Android test APK](https://img.shields.io/badge/Android-Download%20APK-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45522816079/Subject-Japan-android-test-arm64.apk) [![View releases](https://img.shields.io/badge/GitHub-All%20Releases-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases)
 
-> **Project status (November 25, 2026):** Core feature implementation is complete, and the developer completed hands-on testing during a trip to Japan (November 21–23, 2026). The latest standalone Android ARM64 test APK was published November 24 from `86371de`. It is test-signed, not a Play Store release. A signed iPhone package is not available. [Release status and SHA-256](docs/release-status.md).
+> **Project status (November 25, 2026):** Core feature implementation is complete, and the developer completed hands-on testing during a trip to Japan (November 21–23, 2026). The latest standalone Android ARM64 test APK was published November 25 from `27e2ec8`. It is test-signed, not a Play Store release. A signed iPhone package is not available. [Release status and SHA-256](docs/release-status.md).
 
 ## User problem and motivation
 
@@ -12,7 +12,7 @@ Finding a shopping phrase and typing the same clothing sizes repeatedly is diffi
 
 The architecture keeps shared React Native screens/domain logic behind provider interfaces with local Swift/Kotlin modules. Android Room and iOS AsyncStorage share the existing v1 JSON contract. Local phrase packs favor predictable offline behavior; general translation adds model downloads and device-specific constraints. This pass stays on Expo SDK 57 compatible patches rather than introducing a major SDK migration.
 
-**Verification update (November 25, 2026):** The developer completed in-country testing in Japan and subsequently refined coupon refresh handling, including EDION source mapping, invalid response handling and unchanged-catalog notices. Android APK and screen capture workflows succeeded at `86371de`. At `32b6703`, TypeScript and unit tests passed, but Expo Doctor failed, so bundle and browser E2E checks were skipped in that run. The November 20 Quality and native builds passed at `95a215a`. Field testing and automated checks are separate evidence; no per-feature device-test matrix or signed iPhone validation is claimed. [Release status](docs/release-status.md) · [Device checklist](docs/device-validation.md).
+**Verification at `27e2ec8`.** After the Japan field test, the developer refined coupon refresh handling and aligned the Expo SDK 57 patch versions. The November 25 run passed type checking, unit tests, Expo Doctor, bundle generation and browser E2E. Android and iOS simulator builds passed. Signed iPhone installation and individual hardware features still need separate tests. [Run history](docs/release-status.md) · [Device checklist](docs/device-validation.md)
 
 **2026-11-05 fact refresh:** emergency numbers (JNTO hotline 050-3816-2787, Korean embassy and consulate after-hours lines, new Yokohama and Kobe consulates), transit pass prices (Tokyo Subway Ticket ¥1,000/¥1,500/¥2,000, Osaka Amazing Pass ¥3,500), taxi tariffs (Tokyo 2026-04-20, Osaka 2025-11-05, Fukuoka), ATM and travel-card notes, coupon end dates, the 2026 power-bank rule and the ¥3,000 departure tax were re-checked against official sources.
 
@@ -22,7 +22,7 @@ A Japan travel utility app designed for Korean travelers, combining offline shop
 
 The feature list below describes implemented source code and supported UI paths. Hands-on field testing in Japan is complete as reported by the developer; individual device/feature results are not enumerated. Android and iOS native bridges exist for ML Kit translation, camera OCR, offline speech recognition and FeliCa reading; runtime support depends on device, OS, models, permissions and signing. Expo Go and web support a reduced feature set.
 
-**Still required before calling the iPhone version production-ready:** a signed iPhone build, bidirectional offline-translation checks, camera and microphone tests, Apple NFC Tag Reading entitlement verification, genuine Suica/PASMO/ICOCA scans (including cards with fewer than 20 usable records), and notification tests. The November 20 CI compiled Android and an iOS simulator app, but signed iPhone distribution and physical-device checks remain outstanding. See [native validation checklist](docs/device-validation.md).
+**Still required before calling the iPhone version production-ready:** a signed iPhone build, bidirectional offline-translation checks, camera and microphone tests, Apple NFC Tag Reading entitlement verification, genuine Suica/PASMO/ICOCA scans (including cards with fewer than 20 usable records), and notification tests. The November 25 CI compiled Android and an iOS simulator app, but signed iPhone distribution and physical-device checks remain outstanding. See [native validation checklist](docs/device-validation.md).
 
 ## Features
 
@@ -97,7 +97,7 @@ The web/Expo Go builds do not pretend arbitrary text was translated when that fe
 
 ### Download Android Test APK
 
-Download the [November 24 Android test APK](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45324759232/Subject-Japan-android-test-arm64.apk) from [GitHub Releases](https://github.com/homesweetlove/Subject-Japan/releases). It targets ARM64 Android devices and runs without a development server or Expo Go. The installed app name is **Subject Japan Test**. The first time you use free-form translation, connect to Wi-Fi to download the translation models.
+Download the [November 25 Android test APK](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45522816079/Subject-Japan-android-test-arm64.apk) from [GitHub Releases](https://github.com/homesweetlove/Subject-Japan/releases). It targets ARM64 Android devices and runs without a development server or Expo Go. The installed app name is **Subject Japan Test**. The first time you use free-form translation, connect to Wi-Fi to download the translation models.
 
 The test-only package `com.subjectjapan.app.preview` keeps its data separate from the production app. The APK uses Expo template test signing and is not a Play Store distribution. Signing key files are not stored in the repository or release. Future test APKs can also be generated from GitHub Actions using **Android test APK → Run workflow**; the workflow verifies bundle inclusion, signature, and package ID, then publishes the APK and SHA-256 to a GitHub prerelease.
 

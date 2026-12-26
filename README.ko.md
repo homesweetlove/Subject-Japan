@@ -2,9 +2,9 @@
 
 # SUBJECT:JAPAN
 
-[![Android APK 바로 다운로드](https://img.shields.io/badge/Android-APK%20%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45324759232/Subject-Japan-android-test-arm64.apk) [![전체 릴리스](https://img.shields.io/badge/GitHub-%EC%A0%84%EC%B2%B4%20%EB%A6%B4%EB%A6%AC%EC%8A%A4-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases)
+[![Android APK 바로 다운로드](https://img.shields.io/badge/Android-APK%20%EB%B0%94%EB%A1%9C%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-2EA44F?style=for-the-badge&logo=android&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45522816079/Subject-Japan-android-test-arm64.apk) [![전체 릴리스](https://img.shields.io/badge/GitHub-%EC%A0%84%EC%B2%B4%20%EB%A6%B4%EB%A6%AC%EC%8A%A4-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/homesweetlove/Subject-Japan/releases)
 
-> **프로젝트 상태 (2026년 11월 25일):** 주요 기능 구현 완료 및 개발자 일본 현지 실사용 테스트 완료(2026년 11월 21~23일). 최신 Android ARM64 독립 실행 테스트 APK는 11월 24일 커밋 `86371de`에서 빌드·게시했습니다. 테스트 서명본이며 Play Store 정식 배포본은 아닙니다. iPhone 설치 파일은 없습니다. [릴리스 정보 및 SHA-256](docs/release-status.md).
+> **프로젝트 상태 (2026년 11월 25일):** 주요 기능 구현 완료 및 개발자 일본 현지 실사용 테스트 완료(2026년 11월 21~23일). 최신 Android ARM64 독립 실행 테스트 APK는 11월 25일 커밋 `27e2ec8`에서 빌드·게시했습니다. 테스트 서명본이며 Play Store 정식 배포본은 아닙니다. iPhone 설치 파일은 없습니다. [릴리스 정보 및 SHA-256](docs/release-status.md).
 
 한국 여행자를 위한 일본 여행 유틸리티 앱입니다. 오프라인 쇼핑·번역, 여행 일정, 결제 계산, 쿠폰 혜택, 멤버십 지갑을 하나의 앱에서 제공합니다.
 
@@ -14,7 +14,7 @@
 
 **핵심 흐름:** 내 사이즈 저장 → 번역의 사이즈/재고 문장 선택 → 일본어 확인·크게 보기 → 필요하면 즐겨찾기 → 앱을 다시 열어 재사용. 저장 실패 시 기존 데이터를 유지하고 오류를 안내합니다.
 
-**2026-11-25 검증 업데이트:** 개발자가 직접 일본을 방문해 실사용 테스트를 마쳤으며, 이후 쿠폰 새로고침의 에디온 출처 매핑·잘못된 응답 처리·목록 변경 여부 안내를 보완했습니다. `86371de`의 Android APK 및 화면 캡처 워크플로는 성공했습니다. `32b6703`의 TypeScript 검사와 단위 테스트는 통과했으나 Expo Doctor가 실패하여 해당 실행의 번들·브라우저 E2E 검사는 건너뛰었습니다. 11월 20일 `95a215a`의 Quality·네이티브 빌드는 성공했습니다. 현지 실사용과 자동 검사는 별개의 근거이며, 기능별 실기기 결과표와 서명된 iPhone 검증까지 완료되었다는 의미는 아닙니다. [릴리스 현황](docs/release-status.md) · [실기기 체크리스트](docs/device-validation.md)
+**커밋 `27e2ec8` 검증 결과** · 일본 현지 테스트 이후 에디온 쿠폰 출처와 갱신 오류 처리를 보완하고 Expo SDK 57의 패치 버전을 맞췄습니다. 11월 25일에는 타입 검사, 단위 테스트, Expo Doctor, 번들 생성, 브라우저 E2E, Android 및 iOS 시뮬레이터 빌드가 모두 통과했습니다. 서명된 iPhone 앱 설치와 기기별 기능은 별도로 검증해야 합니다. [검증 이력](docs/release-status.md) · [실기기 체크리스트](docs/device-validation.md)
 
 **2026-11-05 정보 최신화:** 긴급 연락처(일본정부관광국 상담 050-3816-2787, 대사관·총영사관 근무시간 외 번호, 요코하마·고베 총영사관 추가), 교통 패스 가격(도쿄 서브웨이 티켓 1,000/1,500/2,000엔, 오사카 주유패스 3,500엔), 택시 요금표(도쿄 2026-04-20, 오사카 2025-11-05, 후쿠오카), 현금 인출기·트래블카드 안내, 쿠폰 종료일, 2026년 보조배터리 규정, 출국세 3,000엔을 공식 안내와 다시 대조했습니다.
 
@@ -22,7 +22,7 @@
 
 아래 목록은 구현된 기능과 UI 경로입니다. 개발자의 일본 현지 실사용 테스트는 완료했으며, 개별 기종·기능별 결과표는 별도로 기록하지 않았습니다. Android·iOS 네이티브 모듈의 번역, OCR, 기기 내 음성 인식, FeliCa 읽기는 기종·OS·언어팩·권한·서명에 따라 지원 범위가 달라집니다. Expo Go와 웹은 제한된 기능만 제공합니다.
 
-**iPhone 출시 전 검증이 필요한 부분:** 실제 서명된 앱 설치, 한↔일 오프라인 번역, 카메라·마이크, Apple NFC capability와 실물 Suica/PASMO/ICOCA(기록이 20건보다 적은 카드 포함), 로컬 알림. 2026년 11월 20일 CI에서는 Android와 iOS 시뮬레이터 컴파일이 성공했지만, 실제 서명된 iPhone 배포와 실기기 기능 검증은 완료되지 않았습니다. [실기기 검증 체크리스트](docs/device-validation.md)를 참고하세요.
+**iPhone 출시 전 검증이 필요한 부분:** 실제 서명된 앱 설치, 한↔일 오프라인 번역, 카메라·마이크, Apple NFC capability와 실물 Suica/PASMO/ICOCA(기록이 20건보다 적은 카드 포함), 로컬 알림. 2026년 11월 25일 CI에서는 Android와 iOS 시뮬레이터 컴파일이 성공했지만, 실제 서명된 iPhone 배포와 실기기 기능 검증은 완료되지 않았습니다. [실기기 검증 체크리스트](docs/device-validation.md)를 참고하세요.
 
 ## 주요 기능
 
@@ -102,7 +102,7 @@ React Native + Expo SDK 57 + TypeScript. 공통 UI와 도메인 코드를 사용
 
 ### Android 테스트 APK 다운로드
 
-[2026년 11월 24일 Android 테스트 APK](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45324759232/Subject-Japan-android-test-arm64.apk)를 [GitHub Releases](https://github.com/homesweetlove/Subject-Japan/releases)에서 내려받아 설치합니다. ARM64 Android 기기용이며 개발 서버나 Expo Go 없이 실행합니다. 설치된 앱 이름은 **Subject Japan Test**입니다. 처음 자유 입력 번역을 사용할 때는 Wi-Fi로 번역팩을 내려받습니다.
+[2026년 11월 25일 Android 테스트 APK](https://github.com/homesweetlove/Subject-Japan/releases/download/android-test-45522816079/Subject-Japan-android-test-arm64.apk)를 [GitHub Releases](https://github.com/homesweetlove/Subject-Japan/releases)에서 내려받아 설치합니다. ARM64 Android 기기용이며 개발 서버나 Expo Go 없이 실행합니다. 설치된 앱 이름은 **Subject Japan Test**입니다. 처음 자유 입력 번역을 사용할 때는 Wi-Fi로 번역팩을 내려받습니다.
 
 테스트 전용 패키지 `com.subjectjapan.app.preview`는 정식 앱과 데이터가 분리됩니다. APK는 Expo 템플릿의 테스트 서명을 사용하며 Play Store 배포본이 아닙니다. 키 파일은 저장소나 릴리스에 올리지 않습니다. 다음 테스트 APK도 GitHub Actions의 **Android test APK → Run workflow**에서 생성할 수 있으며, 번들 포함·서명·패키지 ID를 검사한 후 GitHub 프리릴리스에 APK와 SHA-256을 게시합니다.
 
