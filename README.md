@@ -6,6 +6,12 @@
 
 > **Project status (November 25, 2026):** Core feature implementation is complete, and the developer completed hands-on testing during a trip to Japan (November 21–23, 2026). The latest standalone Android ARM64 test APK was published November 25 from `27e2ec8`. It is test-signed, not a Play Store release. A signed iPhone package is not available. [Release status and SHA-256](docs/release-status.md).
 
+[Web test screenshots](https://homesweetlove.github.io/work.html#subject-japan) · [Capture source](https://github.com/homesweetlove/Subject-Japan/tree/6cd62527554d16e200705649f5426a7246679364)
+
+<a href="https://homesweetlove.github.io/assets/japan/22-show.png"><img src="https://homesweetlove.github.io/assets/japan/22-show.png" width="30%" alt="Show a size request"></a>
+<a href="https://homesweetlove.github.io/assets/japan/35-pay-coins.png"><img src="https://homesweetlove.github.io/assets/japan/35-pay-coins.png" width="30%" alt="Choose coins"></a>
+<a href="https://homesweetlove.github.io/assets/japan/48-trip-checklist.png"><img src="https://homesweetlove.github.io/assets/japan/48-trip-checklist.png" width="30%" alt="Check the packing list"></a>
+
 ## User problem and motivation
 
 Finding a shopping phrase and typing the same clothing sizes repeatedly is difficult during a conversation in a Japanese store. This app keeps sizes and authored phrases available locally, including when connectivity is poor. The central flow is **save sizes → choose a shopping phrase → show Japanese → favorite it for reuse after restart**. Free-text translation requires a dedicated native build and downloaded on-device models.

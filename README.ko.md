@@ -8,6 +8,12 @@
 
 한국 여행자를 위한 일본 여행 유틸리티 앱입니다. 오프라인 쇼핑·번역, 여행 일정, 결제 계산, 쿠폰 혜택, 멤버십 지갑을 하나의 앱에서 제공합니다.
 
+[웹 테스트 화면](https://homesweetlove.github.io/work.html#subject-japan) · [화면 캡처 출처](https://github.com/homesweetlove/Subject-Japan/tree/6cd62527554d16e200705649f5426a7246679364)
+
+<a href="https://homesweetlove.github.io/assets/japan/22-show.png"><img src="https://homesweetlove.github.io/assets/japan/22-show.png" width="30%" alt="의류 사이즈 질문"></a>
+<a href="https://homesweetlove.github.io/assets/japan/35-pay-coins.png"><img src="https://homesweetlove.github.io/assets/japan/35-pay-coins.png" width="30%" alt="거스름돈 계산"></a>
+<a href="https://homesweetlove.github.io/assets/japan/48-trip-checklist.png"><img src="https://homesweetlove.github.io/assets/japan/48-trip-checklist.png" width="30%" alt="쇼핑 준비 목록"></a>
+
 ## 사용자 문제와 개발 동기
 
 일본 매장에서 필요한 문장을 급히 찾거나, 사이즈를 매번 다시 입력하는 불편을 줄이기 위해 시작했습니다. 통신이 불안정한 여행 중에도 저장한 사이즈와 작성된 쇼핑 문장을 즉시 꺼내 직원에게 보여주는 것이 핵심입니다. 자유 입력 번역은 기기 내 모델이 준비된 전용 앱에서 처리합니다.
